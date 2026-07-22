@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="stylesheet" href="css/popup.css" />
+</head>
+<body>
+  <div class="section">
+    <div class="section-title">Headers <span class="status" data-status="headers">saved ✓</span></div>
+    <div class="table" id="headers">
+      <div class="row head">
+        <span></span><span>Domain</span><span>Header</span><span>Value</span><span></span>
+      </div>
+    </div>
+    <button class="add" data-add="headers">+ Add header</button>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Redirects <span class="status" data-status="redirects">saved ✓</span></div>
+    <div class="table" id="redirects">
+      <div class="row head redirect">
+        <span></span><span>From (regex)</span><span>To (substitution)</span><span></span>
+      </div>
+    </div>
+    <button class="add" data-add="redirects">+ Add redirect</button>
+  </div>
+
+  <script type="module" src="js/popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "HeadRedMod",
+  "version": "1.0.0",
+  "description": "Добавляет кастомные заголовки и редиректы по доменам/маскам.",
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "js/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "HeadRedMod",
+    "default_icon": {
+      "16": "icons/icon_none_16.png",
+      "32": "icons/icon_none_32.png",
+      "48": "icons/icon_none_48.png",
+      "128": "icons/icon_none_128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon_none_16.png",
+    "32": "icons/icon_none_32.png",
+    "48": "icons/icon_none_48.png",
+    "128": "icons/icon_none_128.png"
+  }
+}
